@@ -2,6 +2,8 @@ name: Test Sling Action
 
 on:
   workflow_dispatch:
+  push:
+    branches: [tmp-ci-run]
   repository_dispatch:
     types: [test-sling-action]
 
